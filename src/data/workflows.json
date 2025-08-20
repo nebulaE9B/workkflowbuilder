@@ -1,0 +1,49 @@
+[
+  {
+    "nodes": [
+      {
+        "id": "dataDiscovery-1755679340674-889",
+        "type": "agent",
+        "position": {
+          "x": -260.5,
+          "y": -29.5
+        },
+        "data": {
+          "label": "Data Discovery Agent",
+          "subtitle": "Autonomous profiling & insights"
+        },
+        "measured": {
+          "width": 226,
+          "height": 86
+        },
+        "selected": true,
+        "dragging": false
+      },
+      {
+        "id": "discovery-1755679343158-678",
+        "type": "agent",
+        "position": {
+          "x": -58.5,
+          "y": 168
+        },
+        "data": {
+          "label": "Discovery Agent",
+          "subtitle": "Connect to sources & profile"
+        },
+        "measured": {
+          "width": 226,
+          "height": 86
+        }
+      }
+    ],
+    "edges": [
+      {
+        "source": "dataDiscovery-1755679340674-889",
+        "target": "discovery-1755679343158-678",
+        "animated": true,
+        "id": "xy-edge__dataDiscovery-1755679340674-889-discovery-1755679343158-678"
+      }
+    ],
+    "timestamp": "2025-08-20T08:44:53.339Z"
+  }
+]
